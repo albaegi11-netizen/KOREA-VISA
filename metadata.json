@@ -1,0 +1,6 @@
+{
+  "name": "We행정사",
+  "description": "대한민국 최초의 외국인 출입국/비자 전문 행정사 매칭 서비스. 외국인 사용자의 비자 상태, 언어, 거주 지역을 분석하여 최적의 전문 행정사를 매칭하고 행정 절차 가이드를 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
